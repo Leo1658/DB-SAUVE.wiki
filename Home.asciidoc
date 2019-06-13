@@ -12,9 +12,12 @@ Une fois terminé, vous pourrez proposer une pull request qui sera analysée sel
 ## Points pour validation
 
  Seront pris en compte les points suivants :
-* Un fonctionnement apportant une avancée par des fonctions supplémentaires ou résolutions de bugs
-* Le travail effectué doit rester propre et fournit de commentaires pour une bonne compréhension
-* Tout nouveau script doit être testé avant proposition 
+
+- Un fonctionnement apportant une avancée par des fonctions 
+  supplémentaires ou résolutions de bugs
+- Le travail effectué doit rester propre et fournit de commentaires 
+  pour une bonne compréhension
+- Tout nouveau script doit être testé avant proposition 
 
 # Contact :
 Adresse mail : anonyme@gmail.com
