@@ -1,3 +1,5 @@
+# GUIDE POUR CONTRIBUER
+
 # Comment contribuer ?
 
 DB-SAUVE est un projet open source auquel il est possible de contribuer.
