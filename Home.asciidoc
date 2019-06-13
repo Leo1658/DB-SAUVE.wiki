@@ -1,0 +1,20 @@
+Comment contribuer ?
+
+DB-SAUVE est un projet open source auquel il est possible de contribuer.
+Cette page sera donc votre guide si vous souhaitez participer à l'optimisation de ce script.
+
+Comment participer ?
+
+En suivant le  guide officiel si vous rencontrez des difficultés, il vous sera possible de cloner ce projet.
+Ce dernier étant hébergé sur Github, le clonage reste la solution la plus simple.
+Une fois terminé, vous pourrez proposer une pull request qui sera analysée selon nos besoins.
+
+Points pour validation
+
+ Seront pris en compte les points suivants :
+* Un fonctionnement apportant une avancée par des fonctions supplémentaires ou résolutions de bugs
+* Le travail effectué doit rester propre et fournit de commentaires pour une bonne compréhension
+* Tout nouveau script doit être testé avant proposition 
+
+Contact :
+Adresse mail : anonyme@gmail.com
