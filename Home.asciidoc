@@ -18,7 +18,7 @@ Une fois terminé, vous pourrez proposer une pull request qui sera analysée sel
  Seront pris en compte les points suivants :
 
 - Un fonctionnement apportant une avancée par des fonctions 
-  supplémentaires ou résolutions de bugs
+  supplémentaires ou résolution de bugs
 - Le travail effectué doit rester propre et fournit de commentaires 
   pour une bonne compréhension
 - Tout nouveau script doit être testé avant proposition 
